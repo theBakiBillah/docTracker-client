@@ -1,0 +1,82 @@
+[
+    {
+        "name": "Dr. Ayesha Rahman",
+        "specialization": "Cardiology",
+        "hospital": "Dhaka Medical College Hospital",
+        "phone": "+8801712345678",
+        "email": "ayesha.rahman@dmch.edu.bd",
+        "image": "https://images.unsplash.com/photo-1559839734-2b71ea197ec2?w=400&auto=format&fit=crop&q=60"
+    },
+    {
+        "name": "Dr. Kamrul Hasan",
+        "specialization": "Neurology",
+        "hospital": "National Institute of Neurosciences",
+        "phone": "+8801812345679",
+        "email": "kamrul.hasan@nins.edu.bd",
+        "image": "https://images.unsplash.com/photo-1612349317150-e413f6a5b16d?w=400&auto=format&fit=crop&q=60"
+    },
+    {
+        "name": "Dr. Farhana Akter",
+        "specialization": "Pediatrics",
+        "hospital": "Bangabandhu Sheikh Mujib Medical University",
+        "phone": "+8801912345680",
+        "email": "farhana.akter@bsmmu.edu.bd",
+        "image": "https://images.unsplash.com/photo-1594824476967-48c8b964273f?w=400&auto=format&fit=crop&q=60"
+    },
+    {
+        "name": "Dr. Tanvir Ahmed",
+        "specialization": "Orthopedics",
+        "hospital": "Square Hospital",
+        "phone": "+8802012345681",
+        "email": "tanvir.ahmed@squarehospital.com",
+        "image": "https://images.unsplash.com/photo-1622253692010-333f2da6031d?w=400&auto=format&fit=crop&q=60"
+    },
+    {
+        "name": "Dr. Nusrat Jahan",
+        "specialization": "Dermatology",
+        "hospital": "Evercare Hospital",
+        "phone": "+8802112345682",
+        "email": "nusrat.jahan@evercarebd.com",
+        "image": "https://images.unsplash.com/photo-1651008376811-b90baee60c1f?w=400&auto=format&fit=crop&q=60"
+    },
+    {
+        "name": "Dr. Rafiqul Islam",
+        "specialization": "Gastroenterology",
+        "hospital": "United Hospital",
+        "phone": "+8802212345683",
+        "email": "rafiqul.islam@unitedhospital.com",
+        "image": "https://images.unsplash.com/photo-1537368910025-700350fe46c7?w=400&auto=format&fit=crop&q=60"
+    },
+    {
+        "name": "Dr. Sharmin Sultana",
+        "specialization": "Gynecology",
+        "hospital": "Labaid Specialized Hospital",
+        "phone": "+8802312345684",
+        "email": "sharmin.sultana@labaid.com",
+        "image": "https://images.unsplash.com/photo-1527613426441-4da17471b66d?w=400&auto=format&fit=crop&q=60"
+    },
+    {
+        "name": "Dr. Imran Hossain",
+        "specialization": "ENT",
+        "hospital": "Ibn Sina Hospital",
+        "phone": "+8802412345685",
+        "email": "imran.hossain@ibnsina.com",
+        "image": "https://images.unsplash.com/photo-1622902046580-2b47f47f5471?w=400&auto=format&fit=crop&q=60"
+    },
+    {
+        "name": "Dr. Sadia Afrin",
+        "specialization": "Endocrinology",
+        "hospital": "Popular Diagnostic Centre",
+        "phone": "+8802512345686",
+        "email": "sadia.afrin@popular.com",
+        "image": "https://images.unsplash.com/photo-1607990281513-2c110a25bd8c?w=400&auto=format&fit=crop&q=60"
+    },
+    {
+        "name": "Dr. Mehedi Hasan",
+        "specialization": "Pulmonology",
+        "hospital": "Asgar Ali Hospital",
+        "phone": "+8802612345687",
+        "email": "mehedi.hasan@asgarali.com",
+        "image": "https://images.unsplash.com/photo-1582750433449-648ed127bb54?w=400&auto=format&fit=crop&q=60"
+    }
+]

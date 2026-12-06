@@ -15,6 +15,15 @@ const nextConfig: NextConfig = {
       },
     },
   },
+  // ✅ ইমেজ ডোমেইন অ্যালাউ করুন
+  images: {
+    remotePatterns: [
+      {
+        protocol: "https",
+        hostname: "images.unsplash.com",
+      },
+    ],
+  },
 };
 
 export default nextConfig;
